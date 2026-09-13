@@ -4,3 +4,4 @@ seaborn
 jupyter
 huggingface_hub
 datasets
+scipy
